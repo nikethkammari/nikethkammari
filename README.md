@@ -18,7 +18,7 @@
  Currently Pursuing: Data Analysis by Sketch Brains and Full Stack by 10000 Coders.
 </p>
 
-<h2>🌐 Connect Me Here</h2>
+<h2> Connect Me Here</h2>
 
 <p align="center">
   <a href="https://niketh-portfolio.vercel.app/" target="_blank">
