@@ -27,6 +27,8 @@
   <a href="https://www.linkedin.com/in/nikethkammari/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <img src="https://komarev.com/ghpvc/?username=Manasa-Gangothri&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile views"/>
+
 </p>
 
 ## 🛠️ Tech Stack
