@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="(https://chatgpt.com/s/i_6b23bab393f4819194918535068c30ce)" alt="Niketh Kammari" width="100%" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001A12,50:008F5A,100:50E3A4&height=220&section=header&text=NIKETH%20KAMMARI&fontSize=42&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%"/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:0072FF&height=3&section=header&text=" width="100%"/>
 
 
