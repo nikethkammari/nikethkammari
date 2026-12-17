@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,100:2575FC&height=180&section=header&text=Niketh%20Kammari&fontSize=45&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="100%" />
+  <img src="(https://chatgpt.com/s/i_6b23bab393f4819194918535068c30ce)" alt="Niketh Kammari" width="100%" />
 </p>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:0072FF&height=3&section=header&text=" width="100%"/>
 
