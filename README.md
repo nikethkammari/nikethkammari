@@ -36,7 +36,7 @@
   <img src="https://komarev.com/ghpvc/?username=nikethkammari&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<h2>🛠️ Tech Stack</h2>
+<h2> Tech Stack</h2>
 
 <h3>💻 Programming Languages</h3>
 
