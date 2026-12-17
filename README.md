@@ -27,6 +27,11 @@
   <a href="https://www.linkedin.com/in/nikethkammari/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;
+  <a href="mailto:ananthulamanasagangothri@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+  &nbsp;&nbsp;
   <img src="https://komarev.com/ghpvc/?username=nikethkammari&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge" alt="Profile views"/>
 
 </p>
