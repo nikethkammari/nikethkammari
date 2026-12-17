@@ -8,7 +8,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:0072FF&height=3&section=header&text=" width="100%"/>
 
-<h2>🚀 About Me</h2>
+<h2> About Me</h2>
 
 <p>
  B.Tech in Computer Science Engineering | Expected Graduation: 2027.<br><br>
